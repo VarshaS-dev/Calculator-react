@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+*{
+  box-sizing: border-box;
+  font-family: 'Press Start 2P', cursive;
+}
+
+.titan-one-regular {
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+  margin: 0;
+  height: 100vh;
+  background-color: #ff8da1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./bg2.jpg");
+}
+
+.calculator{
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(255,192,203,0.6);
+  border: 15px solid #ffb6c1;
+}
+
+.calculator h1{
+  text-align: center;
+  color: #ff1493;
+  text-shadow: #ff8db5 5px 5px 10px;
+  margin-bottom: 20px;
+  font-size: 30px;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px #ffe4e1;
+}
+
+
+/* Display */
+.display {
+  background: #ffddee;
+  color: #ff1493;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 18px;
+  text-align: right;
+  min-height: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: inset 2px 2px #ffb6c1, inset -2px -2px #ffc0cb;
+}
+
+
+.input {
+  font-size: 14px;
+  color: #d147a3;
+  word-wrap: break-word;
+}
+
+.result {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 4px;
+  color: #c71585;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+
+button {
+  height: 55px;
+  font-size: 14px;
+  font-weight: bold;
+  border: 2px solid #ffb6c1;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #ffc0cb;
+  color: #8b008b;
+  transition: all 0.2s;
+  box-shadow: 2px 2px #ffb6c1, -2px -2px #ffe4e1;
+}
+
+button:hover {
+  background: #ffb6c1;
+  transform: translateY(-2px);
+  box-shadow: 4px 4px #ffb6c1, -4px -4px #ffe4e1;
+}
+
+
+button:active {
+  transform: translateY(0px);
+  box-shadow: inset 2px 2px #ffb6c1, inset -2px -2px #ffe4e1;
+}
+
+/* Operators style (+, -, *, /) */
+button:nth-child(4n) {
+  background: #ff69b4;
+  color: #fff0f5;
+}
+
+/* Equal button (=) */
+button:nth-child(14) {
+  background: #ff1493;
+  color: #fff;
+}
+
+/* Clear button (C) */
+button:nth-child(15) {
+  background: #ff69b4;
+  color: #8b008b;
+}
+
+/* Backspace button */
+button:last-child {
+  grid-column: span 4;
+  background: #ff69b4;
+  color: #fff;
+}
+
+
